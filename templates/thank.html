@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thank You</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f4f9ff;
+      margin: 0;
+    }
+    h2 {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h2>
+    {% if sender_name %}
+      Thank you, {{ sender_name }}! I will get in touch with you shortly.
+    {% else %}
+      Thank you! I will get in touch with you shortly.
+    {% endif %}
+  </h2>
+</body>
+</html>
